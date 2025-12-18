@@ -1,0 +1,48 @@
+# -------- Python --------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# -------- Virtual Environment --------
+venv/
+env/
+.venv/
+
+# -------- Jupyter / ML Artifacts --------
+*.p
+*.pickle
+*.joblib
+*.h5
+*.ckpt
+
+# -------- Dataset (large files, don’t commit) --------
+Flicker8k_Dataset/
+Flickr8k_text/
+
+# -------- Model Outputs --------
+models/
+checkpoints/
+weights/
+
+# -------- Logs --------
+*.log
+logs/
+
+# -------- OS Files --------
+.DS_Store
+Thumbs.db
+
+# -------- IDE / Editor --------
+.vscode/
+.idea/
+*.swp
+
+# -------- Environment Variables --------
+.env
+.env.local
